@@ -1,0 +1,13 @@
+Welcome to the Login wiki!
+
+this is the list of link who help me to create the login
+
+identity server to authenticate user and verify authorization
+https://docs.identityserver.io/en/release/quickstarts/8_entity_framework.html
+
+sqlite tu use sqlite database
+https://docs.microsoft.com/fr-fr/ef/core/get-started/overview/first-app?tabs=visual-studio
+
+Send grid to send email
+https://app.sendgrid.com/
+
