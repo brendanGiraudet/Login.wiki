@@ -10,4 +10,6 @@ https://docs.microsoft.com/fr-fr/ef/core/get-started/overview/first-app?tabs=vis
 
 Send grid to send email
 https://app.sendgrid.com/
+Msdn to implement sender email
+https://docs.microsoft.com/en-us/aspnet/core/security/authentication/accconfirm?view=aspnetcore-6.0&tabs=visual-studio
 
