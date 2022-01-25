@@ -13,3 +13,6 @@ https://app.sendgrid.com/
 Msdn to implement sender email
 https://docs.microsoft.com/en-us/aspnet/core/security/authentication/accconfirm?view=aspnetcore-6.0&tabs=visual-studio
 
+msdn to use ef tools
+https://docs.microsoft.com/en-us/ef/core/cli/dotnet#installing-the-tools
+
